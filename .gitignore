@@ -1,0 +1,26 @@
+# virtual env
+.rosbagsa/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# outputs
+out/
+*.png
+*.pdf
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# bags (optional)
+bags/*
+*.bag
+*.db3
+*.mcap
+metadata.yaml
